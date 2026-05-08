@@ -17,9 +17,9 @@ g++ main.cpp -o flappybird ^
 -L C:\SFML\lib ^
 -lsfml-graphics -lsfml-window -lsfml-system -lsfml-audio
 ```
-(note if you are on Linux or macOS remove the ^ and use \ or a single line)
+(Note: if you are on Linux or macOS remove the ^ and use \ or a single line)
 
-now this process is ONLY for Windows
+Now this process is ONLY for Windows
 from C:\SFML\bin copy the next DLLs
 ```
 sfml-graphics-2.dll
@@ -29,7 +29,8 @@ sfml-audio-2.dll
 ```
 plus openal32.dll 
 
-run the game with
+Run the game with
 ```
 ./flappybird
 ```
+Or run the executable file that is on the game folder
