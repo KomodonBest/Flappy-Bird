@@ -65,16 +65,11 @@ If you built or linked dynamically on Windows, copy the required SFML DLLs from 
 - sfml-window-2.dll
 - sfml-system-2.dll
 - sfml-audio-2.dll
-Also copy `openal32.dll` if your build depends on it.
+Also copy `openal32.dll` if your build depends on it
 
 ## Run
 Run the game:
 ```
 ./flappybird
 ```
-Or double-click the executable in your file manager.
-
-## Other suggestions (optional)
-- Add a Controls section explaining how to play (key bindings).
-- Add a LICENSE file if you want to define reuse terms.
-- Consider adding a Makefile or a small build script for each platform to simplify building.
+Or double-click the executable in your file manager
